@@ -1,6 +1,18 @@
 {
   "apps": [
     {
+      "id": "com.seros.captchareader",
+      "name_fa": "کپچاخوان (Captcha Reader)",
+      "name_en": "Captcha Reader",
+      "developer": "سیروس شکاری (Seros Shekari)",
+      "description_fa": "کپچاخوان آفلاین فارسی و انگلیسی ویژه نابینایان با هوش مصنوعی PaddleOCR و Tesseract. روی تصویر کپچا در مرورگر کلیک طولانی کرده و به Captcha Reader اشتراک‌گذاری کنید تا با صدا خوانده و کپی شود.",
+      "description_en": "Offline Persian & English Captcha Reader for the Blind powered by PaddleOCR (ONNX Runtime) and Tesseract. Share any captcha image to Captcha Reader for instant TTS readout and clipboard copy.",
+      "version_code": 1,
+      "version_name": "1.0",
+      "apk_url": "https://github.com/seros66/Captcha-Reader/releases/download/v1.0/Captcha-Reader-v1.0-android.apk",
+      "category": "accessibility"
+    },
+    {
       "id": "ir.seros.ailintts",
       "name_fa": "موتور سخنگوی آیلین (Ailin TTS)",
       "name_en": "Ailin Persian TTS",
